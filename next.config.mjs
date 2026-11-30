@@ -86,6 +86,11 @@ const nextConfig = {
 				],
 			},
 			{
+				/* 2027 정적 사이트의 그림 · 영상 · 글꼴. 파일명이 고정이라 하루만 캐시한다. */
+				source: "/assets/:path*",
+				headers: [{ key: "Cache-Control", value: "public, max-age=86400" }],
+			},
+			{
 				/* UUID 파일명은 불변 — 1년 immutable. 변경 시 새 UUID 발급해 cache-bust. */
 				source: "/media/:path*",
 				headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
@@ -94,12 +99,21 @@ const nextConfig = {
 	},
 
 	async rewrites() {
-		return [
-			{
-				source: "/media/:id*",
-				destination: "https://storage.googleapis.com/bigtablet-homepage/:id*",
-			},
-		];
+		return {
+			/* 2027 정적 사이트(대표 요청): / 와 /{이름}.html 을 public/site 의 정적 화면으로 넘긴다.
+			   beforeFiles 라서 app 의 / 화면보다 먼저 적용된다. CSP 는 src/proxy.ts 에서 건다. */
+			beforeFiles: [
+				{ source: "/", destination: "/site/index.html" },
+				{ source: "/:page([a-z0-9-]+).html", destination: "/site/:page.html" },
+			],
+			afterFiles: [
+				{
+					source: "/media/:id*",
+					destination: "https://storage.googleapis.com/bigtablet-homepage/:id*",
+				},
+			],
+			fallback: [],
+		};
 	},
 
 	async redirects() {

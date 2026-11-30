@@ -5,6 +5,31 @@ const LOCALE_COOKIE_KEY = "NEXT_LOCALE";
 const SUPPORTED_LOCALES = ["ko", "en"];
 const DEFAULT_LOCALE = "en";
 
+/* 2027 정적 사이트 — /{이름}.html 주소 (파일은 public/site/{이름}.html) */
+const STATIC_PAGE_RE = /^\/([a-z0-9-]+)\.html$/;
+/* 새 정적 화면으로 대체된 옛 경로 (첫 경로 조각 기준) */
+const LEGACY_REDIRECTS: Record<string, string> = {
+	about: "/about.html",
+	blog: "/news.html",
+	contact: "/contact.html",
+	news: "/news.html",
+	recruit: "/recruit.html",
+};
+/* 정적 화면 전용 CSP — 인라인 script/style 허용, 문의 접수 서버만 외부 연결 허용 */
+const STATIC_SITE_CSP = [
+	"default-src 'self'",
+	"script-src 'self' 'unsafe-inline'",
+	"style-src 'self' 'unsafe-inline'",
+	"img-src 'self' data:",
+	"font-src 'self'",
+	"media-src 'self'",
+	"connect-src 'self' https://server.bigtablet.com",
+	"frame-src 'none'",
+	"object-src 'none'",
+	"base-uri 'self'",
+	"form-action 'self'",
+].join("; ");
+
 /**
  * @description
  * CSP nonce를 생성하고 Content-Security-Policy 헤더를 설정합니다.
@@ -42,23 +67,26 @@ export function proxy(request: NextRequest) {
 		return NextResponse.redirect(to, 308);
 	}
 
-	/* 임시 정적 홈(소장님 요청, #461): / 를 정적 디자인 HTML로 대체.
-	   원복: 이 블록 + public/home-temp.html 삭제하면 기존 React 메인 복귀. */
-	if (url.pathname === "/") {
-		const res = NextResponse.rewrite(new URL("/home-temp.html", url));
-		/* 정적 파일이 인라인 script + 외부 폰트(jsdelivr/google)를 써서 이 응답만 CSP 완화.
-		   앱의 다른 경로는 아래 strict CSP 그대로 유지. */
-		res.headers.set(
-			"Content-Security-Policy",
-			[
-				"default-src 'self'",
-				"script-src 'self' 'unsafe-inline'",
-				"style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com",
-				"font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net",
-				"img-src 'self' data: https://storage.googleapis.com",
-				"base-uri 'self'",
-			].join("; "),
-		);
+	/* 2027 정적 사이트(대표 요청): public/site/*.html 을 / 와 /{이름}.html 주소로 제공한다.
+	   원복: 아래 세 블록과 STATIC_* · LEGACY_REDIRECTS 상수, next.config.mjs 의 beforeFiles rewrites, public/site · public/assets 를
+	   지우면 기존 React 화면으로 돌아간다. */
+	if (url.pathname === "/index.html") {
+		// 화면 안의 index.html 링크는 대표 주소 / 로 보낸다 (같은 화면이 두 주소로 잡히지 않게)
+		return NextResponse.redirect(new URL("/", url.origin), 308);
+	}
+
+	// 새 화면으로 바뀐 옛 React 경로 → 새 정적 화면
+	const legacyTarget = LEGACY_REDIRECTS[url.pathname.split("/")[1] ?? ""];
+	if (legacyTarget) {
+		return NextResponse.redirect(new URL(legacyTarget, url.origin), 308);
+	}
+
+	if (url.pathname === "/" || STATIC_PAGE_RE.test(url.pathname)) {
+		/* 주소를 public/site 파일로 넘기는 일은 next.config.mjs 의 rewrites(beforeFiles) 가 한다.
+		   (proxy 에서 rewrite 하면 앞단 프록시 헤더에 따라 자기 자신에게 다시 요청을 보내는 경우가 있다.)
+		   정적 화면은 인라인 script 를 쓰므로 이 응답만 CSP 를 따로 둔다. 앱의 다른 경로는 아래 strict CSP 그대로 유지. */
+		const res = NextResponse.next();
+		res.headers.set("Content-Security-Policy", STATIC_SITE_CSP);
 		return res;
 	}
 
@@ -106,6 +134,6 @@ export function proxy(request: NextRequest) {
 
 export const config = {
 	matcher: [
-		"/((?!api|_next/static|_next/image|favicon.ico|images|fonts|media|monitoring|home-temp.html|robots.txt|sitemap.xml).*)",
+		"/((?!api|_next/static|_next/image|favicon.ico|images|fonts|media|assets/|site/|monitoring|robots.txt|sitemap.xml).*)",
 	],
 };

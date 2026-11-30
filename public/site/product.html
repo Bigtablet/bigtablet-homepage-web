@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>빅태블릿 | 제품</title><meta name="description" content="빅태블릿은 AI가 보는 영상을 가볍게 만드는 영상 기술 기업입니다. AI 분석에 필요한 정보 중심으로 영상을 압축해 같은 회선에 더 많은 카메라를 연결합니다."><meta name="theme-color" content="#0C1B2E"><link rel="icon" href="../assets/logo-black.png"><meta property="og:title" content="빅태블릿 | 제품"><meta property="og:description" content="빅태블릿은 AI가 보는 영상을 가볍게 만드는 영상 기술 기업입니다. AI 분석에 필요한 정보 중심으로 영상을 압축해 같은 회선에 더 많은 카메라를 연결합니다."><meta property="og:type" content="website"><style>
+@font-face{font-family:Pretendard;src:url(../assets/PretendardVariable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--ink:#111820;--sub:#5B6470;--line:#D9DEE4;--soft:#F3F5F7;--navy:#0C1B2E;--accent:#E8621A;--ph:#DFE3E8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;color:var(--ink);background:#fff;line-height:1.6;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+header{border-bottom:1px solid var(--line);background:#fff}
+.nav{display:flex;align-items:center;height:76px;gap:44px}
+.logo{border:1px dashed currentColor;padding:7px 14px;font-size:13px;font-weight:600;opacity:.75}
+.nav ul{display:flex;gap:34px;font-size:16px;font-weight:600;margin-left:auto}
+.nav .cta{background:var(--navy);color:#fff;padding:11px 20px;font-size:14.5px;font-weight:600}
+h1,h2,h3{letter-spacing:-.025em;line-height:1.25}
+.ph{background:var(--ph);display:flex;align-items:center;justify-content:center;min-height:120px}
+.ph span{font-size:13px;color:#6B7480;border:1px dashed #9AA3AE;padding:6px 12px;background:rgba(255,255,255,.65);text-align:center}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;font-size:15px;font-weight:600;border:1px solid var(--ink)}
+.btn.fill{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.acc{background:var(--accent);border-color:var(--accent);color:#fff}
+.txtlink{font-weight:600;border-bottom:1px solid currentColor;padding-bottom:2px}
+.txtlink::after,.arr::after{content:" →";font-weight:400}
+section{padding:96px 0}
+.sec-t{font-size:34px;font-weight:700}
+.sub{color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:44px 0 56px;font-size:14px;color:var(--sub)}
+footer .fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px}
+footer h4{font-size:14px;color:var(--ink);margin-bottom:10px}
+footer li{margin:5px 0}
+.note{position:fixed;left:0;right:0;bottom:0;background:#111820;color:#fff;font-size:12.5px;padding:7px 16px;text-align:center;opacity:.92;z-index:9}
+@media(max-width:860px){
+ .wrap{padding:0 20px}.nav ul{display:none}.nav{height:64px}.nav .cta{margin-left:auto}
+ section{padding:60px 0}.sec-t{font-size:26px}
+ footer .fg{grid-template-columns:1fr 1fr}
+}
+
+.nav a.on{box-shadow:inset 0 -2px 0 currentColor;padding-bottom:6px}
+.subnav{display:flex;gap:26px;font-size:15px;font-weight:600}
+.subnav a.on{border-bottom:2px solid currentColor;padding-bottom:4px}
+.tbl{width:100%;border-collapse:collapse;font-size:15.5px}
+.tbl th{text-align:left;font-size:13.5px;color:var(--sub);font-weight:600;padding:12px 16px 12px 0;border-bottom:2px solid var(--ink)}
+.tbl td{padding:15px 16px 15px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.form label{display:block;font-size:13.5px;color:var(--sub);margin:18px 0 6px}
+.form .in{border:1px solid var(--line);height:46px;background:#fff}
+.form .in.ta{height:130px}
+.form .opts{display:flex;gap:10px;flex-wrap:wrap}
+.form .opts span{border:1px solid var(--line);padding:9px 16px;font-size:14.5px;background:#fff}
+.form .opts span.on{border-color:var(--ink);font-weight:600}
+@media(max-width:860px){
+ body{font-size:16px}
+ p,li,td,dd{font-size:16px}
+ .subnav{gap:4px 18px;flex-wrap:wrap}.subnav a{min-height:44px;display:inline-flex;align-items:center}
+ .txtlink{display:inline-flex;align-items:center;min-height:44px;border-bottom:0;text-decoration:underline;text-underline-offset:5px}
+ .btn{min-height:48px}
+ /* 표는 열을 숨기지 않고 행을 묶음으로 풂: 첫 칸 굵게, 나머지 칸은 아래로 */
+ .tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:auto !important}
+ .tbl th{display:none}
+ .tbl tr{padding:14px 0;border-bottom:1px solid var(--line)}
+ .tbl tr:first-child{display:none}
+ .tbl tbody tr:nth-child(2),.tbl tr:nth-child(2){border-top:2px solid var(--ink)}
+ .tbl td{border:0;padding:2px 0;color:var(--sub)}
+ .tbl td:first-child{color:var(--ink);font-weight:600;font-size:17px}
+ footer{font-size:15px}
+ footer li a,footer li{display:block;padding:7px 0;margin:0;font-size:15px}
+ .newsl a{min-height:48px;align-items:center}
+}
+.mbtn,.mnav{display:none}
+@media(max-width:860px){
+ header{position:sticky;top:0;z-index:20}
+ .nav{gap:10px}
+ .nav .cta{padding:0 16px;height:44px;display:inline-flex;align-items:center}
+ .mbtn{display:inline-flex;align-items:center;gap:9px;height:44px;min-width:44px;padding:0 2px 0 10px;background:none;border:0;color:inherit;font:600 14px Pretendard,sans-serif;cursor:pointer}
+ .mbtn i{position:relative;display:block;width:22px;height:2px;background:currentColor;box-shadow:0 6px 0 currentColor,0 -6px 0 currentColor}
+ header.open .mbtn i{box-shadow:none;transform:rotate(45deg)}
+ header.open .mbtn i::after{content:"";position:absolute;inset:0;background:currentColor;transform:rotate(90deg)}
+ header.open .mnav{display:block}
+ .mnav{position:absolute;left:0;right:0;top:64px;background:#fff;color:var(--ink);border-top:1px solid var(--line);box-shadow:0 12px 24px rgba(12,27,46,.12);max-height:calc(100vh - 64px);overflow:auto}
+ .mnav a{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:0 20px;font-size:18px;font-weight:600;border-bottom:1px solid var(--line)}
+ .mnav a span{font-weight:300}
+ .mnav a.s{min-height:48px;padding-left:36px;font-size:15.5px;font-weight:500;color:var(--sub)}
+}
+
+.logo{border:0;padding:0;opacity:1;display:inline-flex;align-items:center}
+.logo img{height:26px;width:auto;display:block}
+footer .logo img{height:21px}
+.chk{background:#FFF1A8;padding:0 5px;font-weight:500}
+.cap{font-size:14px;color:var(--sub);margin-top:14px;max-width:780px}
+.flowd{display:grid;grid-template-columns:repeat(var(--n,5),1fr);max-width:780px;border:1px solid var(--ink);background:#fff}
+.flowd>div{padding:18px 14px 18px 18px;border-left:1px solid var(--line);position:relative}
+.flowd>div:first-child{border-left:0}
+.flowd .k{font-size:12.5px;color:var(--sub);display:block}
+.flowd b{display:block;font-size:15.5px;margin:5px 0 4px;line-height:1.35}
+.flowd span{font-size:13.5px;color:var(--sub);line-height:1.5;display:block}
+.flowd .own{background:var(--navy);color:#fff}
+.flowd .own .k,.flowd .own span{color:#C3CCD8}
+.flowd>div+div::before{content:"→";position:absolute;left:-11px;top:16px;width:20px;height:20px;line-height:18px;text-align:center;font-size:12px;background:#fff;color:var(--ink);border:1px solid var(--ink);border-radius:50%;z-index:1}
+.bars{max-width:780px;border-top:2px solid var(--ink)}
+.bars .r{display:grid;grid-template-columns:210px 1fr 96px;gap:18px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.bars .l em{display:block;font-style:normal;font-size:13.5px;color:var(--sub)}
+.bars .t{height:22px;background:var(--soft)}
+.bars .t i{display:block;height:100%;background:#9AA3AE}
+.bars .on .t i{background:var(--navy)}
+.bars b{font-size:26px;text-align:right;letter-spacing:-.02em}
+.ppl.np{border-top:2px solid var(--ink);gap:0 28px}
+.ppl.np>div{padding:20px 0}
+.ppl.np b{font-size:19px}
+.ppl.np i{font-style:normal;display:block;font-size:14px;color:var(--sub);margin-bottom:8px}
+.newsl .it{display:grid;grid-template-columns:96px 70px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.kv2 b.s{font-size:22px}
+.d-contact dl{flex-wrap:wrap}
+.form .in{display:block;width:100%;font:inherit;padding:0 12px}
+.form textarea.in{padding:10px 12px}
+@media(max-width:860px){
+ .flowd{grid-template-columns:1fr}
+ .flowd>div{border-left:0;border-top:1px solid var(--line);padding:16px 18px}
+ .flowd>div:first-child{border-top:0}
+ .flowd>div+div::before{content:"↓";left:auto;right:16px;top:-11px}
+ .flowd b{font-size:17px}.flowd span{font-size:15px}
+ .bars .r{grid-template-columns:1fr 84px;gap:8px 12px}.bars .l{grid-column:1/3}
+ .ppl.np{grid-template-columns:1fr}
+ .ppl.np span{font-size:15.5px}
+ .newsl .it{grid-template-columns:84px 1fr;min-height:48px;align-items:center}
+ .tbl td[data-l]:not(:first-child)::before{content:attr(data-l);display:block;font-size:12.5px;color:#7A838F;margin-top:8px}
+ .cap{font-size:14.5px}
+ footer li a{padding:11px 0}
+ .logo{min-height:44px}
+ .form label input[type=checkbox]{width:20px;height:20px;vertical-align:-4px;margin-right:6px}
+}
+
+.row.f{grid-template-columns:90px 1fr 1.5fr 1.15fr 40px}
+.row .fig b{display:block;font-size:34px;letter-spacing:-.03em;line-height:1.15}
+.row .fig span{display:block;font-size:14px;color:var(--sub);margin-top:6px}
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.sec-h .txtlink{white-space:nowrap}
+.backl{font-weight:600;color:var(--sub)}
+.art .ovw td:first-child{width:130px}
+@media(max-width:860px){
+ .note{display:none}
+ .backl{display:inline-flex;align-items:center;min-height:44px}
+ .row.f{grid-template-columns:44px 1fr}.row .fig{grid-column:2;margin-top:6px}.row .fig b{font-size:28px}
+ .sec-h{flex-direction:column;align-items:flex-start;gap:6px}
+}
+
+.gal{display:grid;grid-template-columns:repeat(var(--c,4),1fr);gap:18px;max-width:780px}
+.gal a{display:block;border:1px solid var(--line);background:#fff;padding:10px}
+.gal a:hover{border-color:var(--ink)}
+.gal img{width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:contain;background:var(--soft)}
+.gal span{display:block;font-size:13px;color:var(--sub);margin-top:8px;line-height:1.4}
+.phf{max-width:780px;margin:0 0 8px}
+.phf img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.phf figcaption{font-size:13.5px;color:var(--sub);margin-top:8px}
+.phf video{width:100%;height:auto;display:block;border:1px solid var(--line);background:#8C8C8C;aspect-ratio:16/9}
+.h-fig .phf{max-width:none;margin:0}
+.bav{max-width:780px;margin:0}
+.bav .bx{position:relative;overflow:hidden;border:1px solid var(--ink);background:#8C8C8C}
+.bav video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.bav .cl{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x,50%))}
+.bav .dv{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(17,24,32,.5)}
+.bav .ta,.bav .tb{position:absolute;top:10px;font-size:12.5px;font-weight:600;color:#fff;background:#111820;padding:3px 9px}
+.bav .ta{left:10px}.bav .tb{right:10px;background:var(--navy)}
+.bav input{display:block;width:100%;margin:10px 0 4px;height:28px;accent-color:var(--navy)}
+.bav figcaption{font-size:13.5px;color:var(--sub);margin-top:10px}
+.mt{margin-top:10px;border:1px solid var(--line);background:#fff;padding:16px 18px}
+.mt .mc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.mt .mc span{display:block;font-size:12.5px;color:var(--sub);font-weight:600}
+.mt .mc b{display:block;font-size:24px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.35}
+.mt .mc em{font-style:normal;font-size:12.5px;color:var(--sub);font-variant-numeric:tabular-nums}
+.mt .mc .on b{color:var(--navy)}.mt .mc .df b{color:#B8480C}
+.mt svg{display:block;width:100%;height:110px;margin-top:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--soft)}
+.mt .lg2{display:flex;gap:16px;font-size:12.5px;color:var(--sub);margin-top:6px}
+.mt .lg2 i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}
+.mt .cap{font-size:12.5px;margin-top:10px;max-width:none}
+.mtt{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:12px}
+.mtt th,.mtt td{padding:7px 0;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+.mtt th{font-size:12.5px;color:var(--sub);font-weight:600}
+.mtt th:first-child,.mtt td:first-child{text-align:left}.mtt td[colspan]{text-align:right}
+.mt .mc{grid-template-columns:repeat(var(--mc,3),1fr)}
+.mt .mh{font-size:12.5px;color:var(--sub);font-weight:600;margin-top:14px}
+.mt svg.fr{height:64px;margin-top:6px}
+.ch3 .t{position:relative}.ch3 .t u{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--accent)}
+.zones{display:grid;grid-template-columns:repeat(6,1fr);max-width:780px;font-size:12.5px;font-weight:600;color:var(--sub);margin-bottom:8px}
+.zones span{border-bottom:3px solid var(--ink);padding-bottom:6px;margin-right:8px}
+.ipb{max-width:780px}.ipb .bar{display:flex;height:36px;border:1px solid var(--ink)}
+.ipb .bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:13px;font-weight:600;color:#fff;min-width:22px}
+.ipb .lg3{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--sub);margin-top:10px}
+.ipb .lg3 i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border:1px solid var(--line)}
+.dt2{color:var(--navy);letter-spacing:2px;margin-right:6px;font-size:12.5px}
+@media(max-width:860px){.mt .mc[style]{grid-template-columns:1fr 1fr}.zones{display:none}.mt{padding:14px}.mt .mc{grid-template-columns:1fr 1fr;gap:10px 14px}.mt .mc .df{grid-column:1/3}.mt .mc b{font-size:22px}.mt .cap{font-size:13.5px}.mtt{font-size:13px}}
+.d-hero .bav{max-width:none}
+.ppl.pf{border-top:2px solid var(--ink);padding-top:22px}
+.ppl.pf img,.ppl.pf .nopf{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:var(--soft);margin-bottom:12px}
+.ppl.pf .nopf{display:flex;align-items:center;justify-content:center;font-size:13px}
+.ppl.pf i{font-style:normal;display:block;font-size:14px;color:var(--sub)}
+.ppl.pf b{font-size:19px}
+@media(max-width:860px){.bav input{height:44px}.bav figcaption{font-size:14px}.ppl.pf span{font-size:15px}}
+.ph2{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin-top:22px}
+.ph2 .phf img{aspect-ratio:16/10;object-fit:cover}
+.flowd svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.6;margin-bottom:10px;display:block}
+.cmpf{max-width:780px}
+.cmpf svg{display:block;width:100%;height:auto;border:1px solid var(--ink);background:#fff}
+.cmpf input{display:block;width:100%;margin:10px 0 4px;height:28px;accent-color:var(--navy)}
+.cmpf .lg{display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:14px;color:var(--sub)}
+.cmpf .lg b{display:block;color:var(--ink);font-size:15px}
+.cmpf .lg div:last-child{text-align:right}
+.dots{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:780px}
+.dots>div{border-top:2px solid var(--ink);padding-top:14px}
+.dots h5{font-size:14px;color:var(--sub);font-weight:600}
+.dots .dg{display:flex;flex-wrap:wrap;gap:4px;margin:12px 0;min-height:98px;align-content:flex-start}
+.dots .dg i{width:13px;height:13px;background:#9AA3AE}
+.dots .on .dg i{background:var(--navy)}
+.dots b{font-size:28px;letter-spacing:-.02em;display:block}
+.dots em{font-style:normal;font-size:13.5px;color:var(--sub)}
+.calc{max-width:780px;border:1px solid var(--ink);padding:26px 28px;background:#fff}
+.calc label{display:block;font-size:14px;color:var(--sub);margin-bottom:6px}
+.calc label b{font-size:22px;color:var(--ink);margin:0 2px 0 6px}
+.calc input[type=range]{display:block;width:100%;height:32px;accent-color:var(--navy)}
+.calc .caps{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 22px}
+.calc .caps button{font:600 14px Pretendard,sans-serif;border:1px solid var(--line);background:#fff;padding:0 14px;height:44px;cursor:pointer;color:var(--ink)}
+.calc .caps button.on{border-color:var(--navy);background:var(--navy);color:#fff}
+.calc .cr{display:grid;grid-template-columns:190px 1fr 110px 110px;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.calc .cr span em{display:block;font-style:normal;font-size:13px;color:var(--sub)}
+.calc .t{height:20px;background:var(--soft)}
+.calc .t i{display:block;height:100%;background:var(--navy);max-width:100%}
+.calc .cr.over .t i{background:var(--accent)}
+.calc .cr b{font-size:20px;text-align:right}
+.calc .cr u{text-decoration:none;font-size:13.5px;font-weight:600;text-align:right}
+.calc .cr.over u{color:#B8480C}
+.rb{height:6px;background:var(--line);margin:10px 0 2px;max-width:220px}
+.rb i{display:block;height:100%;background:var(--navy)}
+.ch3{max-width:780px;border-top:2px solid var(--ink);margin-bottom:26px}
+.ch3 .r{display:grid;grid-template-columns:190px 1fr 120px;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.ch3 .t{height:18px;background:var(--soft)}
+.ch3 .t i{display:block;height:100%;background:var(--navy)}
+.ch3 b{text-align:right;font-size:17px}
+.ch3 em{font-style:normal;font-size:13px;color:var(--sub);display:block}
+.tline{max-width:780px;border-left:2px solid var(--ink);margin-left:7px}
+.tline>div{position:relative;padding:0 0 26px 28px}
+.tline>div:last-child{padding-bottom:4px}
+.tline>div::before{content:"";position:absolute;left:-8px;top:9px;width:14px;height:14px;background:var(--ink);border-radius:50%}
+.tline b{font-size:24px;display:block;letter-spacing:-.02em}
+.tline li{padding:3px 0;font-size:16px}
+.tline li::before{content:"· "}
+.h-fig{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;margin-top:36px}
+.h-fig .cmpf{max-width:none}
+.h-fig h3{font-size:22px;margin-bottom:10px}
+.h-fig p{color:var(--sub);margin-bottom:10px}
+@media(max-width:860px){
+ .gal{grid-template-columns:1fr 1fr;gap:12px}.gal span{font-size:13.5px}
+ .ph2{grid-template-columns:1fr}
+ .dots{grid-template-columns:1fr;gap:20px}.dots .dg{min-height:0}
+ .calc{padding:18px 16px}
+ .calc .cr{grid-template-columns:1fr 110px;gap:6px 12px}.calc .cr b{grid-column:2;grid-row:1}.calc .cr .t{grid-column:1/3;grid-row:2}.calc .cr u{grid-column:1/3;grid-row:3;text-align:left}
+ .calc input[type=range],.cmpf input{height:44px}
+ .ch3 .r{grid-template-columns:1fr 110px;gap:6px 12px}.ch3 .t{grid-column:1/3;grid-row:2}
+ .h-fig{grid-template-columns:1fr;gap:20px;margin-top:24px}
+ .phf figcaption{font-size:14px}
+}
+
+.sim{max-width:980px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.sim .sl{border-top:2px solid var(--ink);padding-top:14px}
+.sim h5{font-size:14px;color:var(--sub);font-weight:600}
+.sim .pipe{height:26px;border:1px solid var(--ink);background:#fff;margin:12px 0 8px;position:relative}
+.sim .pipe i{display:block;height:100%;width:0;background:#9AA3AE;transition:width .08s linear}
+.sim .on .pipe i{background:var(--navy)}
+.sim .full .pipe i{background:var(--accent)}
+.sim .sn{font-size:14px;color:var(--sub);font-variant-numeric:tabular-nums}
+.sim .sn b{font-size:30px;color:var(--ink);letter-spacing:-.02em;margin-right:2px}
+.sim .cams{display:flex;flex-wrap:wrap;gap:3px;margin-top:12px;min-height:118px;align-content:flex-start}
+.sim .cams i{width:11px;height:11px;background:#9AA3AE}
+.sim .on .cams i{background:var(--navy)}
+.sim .cams i.w{background:none;border:1px solid #C9CFD6}
+.sim em{display:block;font-style:normal;font-size:13.5px;color:#B8480C;font-weight:600;min-height:22px;margin-top:8px}
+.sim .on em{color:var(--navy)}
+.simx{max-width:980px;margin-top:14px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.simx button{font:600 14px Pretendard,sans-serif;border:1px solid var(--ink);background:#fff;height:44px;padding:0 18px;cursor:pointer;color:var(--ink)}
+.simx .cap{margin:0;max-width:none;flex:1;min-width:240px}
+.mvs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.mv{margin:0}
+.mv video{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border:1px solid var(--line);background:#8C8C8C}
+.mv b{display:block;font-size:17px;margin-top:12px}
+.mv span{display:block;font-size:14.5px;color:var(--sub);margin-top:4px}
+.faq{max-width:980px;border-top:2px solid var(--ink);margin-top:36px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-size:18px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:300;font-size:26px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--sub);padding:0 0 22px;max-width:780px;font-size:16.5px}
+.nws{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.nws a{display:block;border:1px solid var(--line)}
+.nws a:hover{border-color:var(--ink)}
+.nws img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;background:var(--soft)}
+.nws div{padding:12px 14px 14px}
+.nws i{font-style:normal;font-size:12.5px;color:var(--sub)}
+.nws b{display:block;font-size:15.5px;line-height:1.4;margin-top:4px}
+@media(max-width:860px){
+ .sim{grid-template-columns:1fr;gap:22px}.sim .cams{min-height:0}
+ .mvs{grid-template-columns:1fr;gap:26px;margin-top:24px}
+ .faq summary{font-size:17px;min-height:60px}.faq p{font-size:16px}
+ .nws{gap:12px}.nws b{font-size:15px}
+}
+
+:root{--line:#E3E7EC;--soft:#F5F6F8}
+body{line-height:1.7;color:#16202B;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px}
+h1,h2,h3{letter-spacing:-.032em}
+.nav ul{gap:38px;font-size:15.5px;font-weight:500}.nav ul a{transition:opacity .15s}.nav ul a:hover{opacity:.6}
+.nav .cta{padding:12px 22px;transition:background .15s}.nav .cta:hover{background:#162C47}
+.sec-t{font-size:36px;letter-spacing:-.035em}
+.d-hero h1{letter-spacing:-.04em;line-height:1.18}
+.rows{border-top:1px solid var(--ink)}
+.row{transition:background .15s}.row:hover{background:var(--soft)}
+.txtlink{transition:opacity .15s}.txtlink:hover{opacity:.6}
+.btn{transition:background .15s}.btn.fill:hover{background:#162C47}
+.bav .bx,.mv video,.phf img,.phf video{border:0;box-shadow:0 1px 2px rgba(12,27,46,.08),0 18px 40px -18px rgba(12,27,46,.3)}
+.gal a,.nws a{transition:border-color .15s,box-shadow .15s}.gal a:hover,.nws a:hover{box-shadow:0 12px 28px -16px rgba(12,27,46,.3)}
+.tbl th{border-bottom:1px solid var(--ink)}
+.kv2 div:first-child,.newsl,.ovw,.faq,.ch3,.dots>div,.sim .sl,.stepl{border-top-width:1px}
+.case-box{border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(12,27,46,.25)}
+.d-contact{background:var(--navy);color:#fff;padding:80px 0}.d-contact dl{color:#AEB8C6}.d-contact dd{color:#fff}.d-contact .btn.fill{background:#fff;border-color:#fff;color:var(--navy)}.d-contact .btn.fill:hover{background:#E3E7EC}
+footer{background:#081320;color:#93A0B0;border-top:0;padding:56px 0 72px}footer h4{color:#fff}footer .logo img{filter:brightness(0) invert(1)}
+.dark{background:var(--navy);color:#fff}.dark .mv span,.dark .cap{color:#AEB8C6}.dark .txtlink{color:#fff}.dark .chk{color:#111820}.dark .mv video{box-shadow:none}
+.row .fig{display:grid;grid-template-columns:64px 1fr;gap:4px 18px;align-items:center}.row .fig svg{grid-row:1/3;width:64px;height:64px}.row .fig b{font-size:32px;align-self:end}.row .fig span{margin:0;align-self:start}
+.topo{max-width:780px}.topo svg{display:block;width:100%;height:auto}
+@media(min-width:861px){
+ .nav{height:80px}section{padding:112px 0}.d-hero{padding:120px 0 104px}.d-hero h1{font-size:58px}.d-hero p{font-size:18.5px;line-height:1.75}
+ .row{padding:38px 0}.row h3{font-size:26px}.ds{padding:72px 0}.ds h2{font-size:27px}.pgh{padding:88px 0 52px}.pgh h1{font-size:48px;letter-spacing:-.04em}
+}
+@media(max-width:860px){.row .fig{grid-template-columns:52px 1fr}.row .fig svg{width:52px;height:52px}.row .fig b{font-size:27px}.d-contact{padding:56px 0}footer{padding:44px 0 56px}}
+
+.d-hero{padding:104px 0 88px;border-bottom:1px solid var(--line)}
+.d-hero .g{display:grid;grid-template-columns:1.15fr 1fr;gap:72px;align-items:end}
+.d-hero h1{font-size:54px;font-weight:700}
+.d-hero p{font-size:18px;color:var(--sub);margin-bottom:22px}
+.d-hero .links{display:flex;gap:28px}
+.rows{border-top:2px solid var(--ink);margin-top:40px}
+.row{display:grid;grid-template-columns:90px 1fr 1.4fr 1.2fr 40px;gap:28px;padding:34px 0;border-bottom:1px solid var(--line);align-items:start}
+.row .no{font-size:15px;color:var(--sub);font-weight:600;padding-top:6px}
+.row h3{font-size:25px}
+.row p{color:var(--sub)}
+.row ul li{padding:3px 0;font-size:15px}
+.row ul li::before{content:"· "}
+.row .go{font-size:20px;padding-top:4px}
+.d-tech .g{display:grid;grid-template-columns:320px 1fr;gap:72px}
+.d-tech p{font-size:17px;margin-bottom:18px;max-width:760px}
+.d-tech .ph{height:200px;margin:28px 0 24px;max-width:760px}
+.case-box{border:1px solid var(--ink);display:grid;grid-template-columns:300px 1fr;margin-top:40px}
+.case-box table{border-collapse:collapse;width:100%;font-size:15px}
+.case-box .meta{background:var(--soft);padding:34px 30px}
+.case-box td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.case-box td:first-child{color:var(--sub);width:88px}
+.case-box .bd{padding:38px 44px}
+.case-box h3{font-size:27px;margin-bottom:12px}
+.res{margin-top:26px;border-top:1px solid var(--line)}
+.res div{display:grid;grid-template-columns:240px 1fr;gap:20px;padding:13px 0;border-bottom:1px solid var(--line)}
+.res b{font-size:17px}
+.res span{color:var(--sub);font-size:15px}
+.two{display:grid;grid-template-columns:1.25fr 1fr;gap:80px}
+.newsl{border-top:2px solid var(--ink);margin-top:28px}
+.newsl a{display:grid;grid-template-columns:96px 70px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.newsl .dt{color:var(--sub)}
+.newsl .cat{font-size:12.5px;border:1px solid var(--line);text-align:center;padding:1px 0;align-self:center}
+.ovw{border-top:2px solid var(--ink);margin-top:28px;width:100%;border-collapse:collapse;font-size:15.5px}
+.ovw td{padding:14px 0;border-bottom:1px solid var(--line)}
+.ovw td:first-child{color:var(--sub);width:110px}
+.d-contact{background:var(--soft);padding:64px 0}
+.d-contact .g{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.d-contact h2{font-size:28px}
+.d-contact dl{display:flex;gap:36px;margin-top:14px;font-size:15px;color:var(--sub)}
+.d-contact dt{font-size:13px}
+.d-contact dd{color:var(--ink);font-weight:600}
+@media(max-width:860px){
+ .d-hero{padding:56px 0}.d-hero .g,.d-tech .g,.two,.case-box,.d-contact .g{grid-template-columns:1fr;gap:28px}
+ .d-hero h1{font-size:34px}
+ .row{grid-template-columns:44px 1fr;gap:6px 14px}.row p,.row ul{grid-column:2}.row .go{display:none}
+ .res div{grid-template-columns:1fr;gap:2px}.d-contact dl{flex-direction:column;gap:10px}
+ .newsl a{grid-template-columns:84px 1fr}.newsl .cat{display:none}
+}
+
+.pgh{padding:72px 0 44px;border-bottom:1px solid var(--line)}
+.pgh .crumb{font-size:13.5px;color:var(--sub);margin-bottom:18px}
+.pgh h1{font-size:46px;font-weight:700}
+.pgh p.lead{font-size:18px;color:var(--sub);margin-top:16px;max-width:760px}
+.pgh .subnav{margin-top:30px}
+.ds{padding:64px 0;border-bottom:1px solid var(--line)}
+.ds .g{display:grid;grid-template-columns:280px 1fr;gap:64px}
+.ds h2{font-size:26px}
+.ds h2 small{display:block;font-size:14px;color:var(--sub);font-weight:500;margin-top:8px;letter-spacing:0}
+.ds p{font-size:16.5px;max-width:780px;margin-bottom:14px}
+.ds .ph{max-width:780px}
+.kv2 div{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding:16px 0;max-width:780px}
+.kv2 div:first-child{border-top:2px solid var(--ink)}
+.kv2 b{font-size:34px;letter-spacing:-.02em}
+.kv2 span{color:var(--sub)}
+.kv2 em{display:block;font-style:normal;font-size:13.5px;color:var(--sub)}
+.stepl{counter-reset:s;max-width:780px;border-top:2px solid var(--ink)}
+.stepl li{counter-increment:s;display:grid;grid-template-columns:64px 190px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.stepl li::before{content:counter(s,decimal-leading-zero);color:var(--sub);font-weight:600}
+.stepl b{font-size:17px}
+.stepl span{color:var(--sub);font-size:15.5px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;max-width:780px;border:1px solid var(--line)}
+.cmp div{padding:24px 26px}
+.cmp div+div{border-left:1px solid var(--line);background:var(--soft)}
+.cmp h4{font-size:14px;color:var(--sub);margin-bottom:10px}
+.cmp li{padding:6px 0;font-size:15.5px}
+.ppl{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:780px}
+.ppl .ph{height:150px;margin-bottom:12px}
+.ppl b{display:block}
+.ppl span{font-size:14px;color:var(--sub)}
+.yr{font-size:22px;font-weight:700;padding:26px 0 6px;border-bottom:2px solid var(--ink);max-width:780px}
+.newsl.w{max-width:780px;border-top:0;margin-top:0}
+.art{max-width:780px}
+.art h3{font-size:21px;margin:30px 0 10px}
+.art .ph{height:360px;margin:8px 0 28px}
+.art .sum{font-size:22px;line-height:1.5;letter-spacing:-.015em;margin-bottom:8px}
+.ctg{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.ctg dl div{padding:14px 0;border-bottom:1px solid var(--line)}
+.ctg dt{font-size:13.5px;color:var(--sub)}
+.ctg dd{font-weight:600}
+.ctg .ph{height:220px;margin-top:22px}
+@media(max-width:860px){
+ .pgh{padding:44px 0 30px}.pgh h1{font-size:32px}
+ .ds{padding:40px 0}.ds .g,.ctg,.cmp{grid-template-columns:1fr;gap:20px}.cmp div+div{border-left:0;border-top:1px solid var(--line)}
+ .stepl li{grid-template-columns:40px 1fr}.stepl span{grid-column:2}.ppl{grid-template-columns:1fr 1fr}.kv2 b{font-size:26px}
+}
+
+:root{--line:#E3E7EC;--soft:#F5F6F8}
+body{line-height:1.7;color:#16202B;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px}
+h1,h2,h3{letter-spacing:-.032em}
+.nav ul{gap:38px;font-size:15.5px;font-weight:500}.nav ul a{transition:opacity .15s}.nav ul a:hover{opacity:.6}
+.nav .cta{padding:12px 22px;transition:background .15s}.nav .cta:hover{background:#162C47}
+.sec-t{font-size:36px;letter-spacing:-.035em}
+.d-hero h1{letter-spacing:-.04em;line-height:1.18}
+.rows{border-top:1px solid var(--ink)}
+.row{transition:background .15s}.row:hover{background:var(--soft)}
+.txtlink{transition:opacity .15s}.txtlink:hover{opacity:.6}
+.btn{transition:background .15s}.btn.fill:hover{background:#162C47}
+.bav .bx,.mv video,.phf img,.phf video{border:0;box-shadow:0 1px 2px rgba(12,27,46,.08),0 18px 40px -18px rgba(12,27,46,.3)}
+.gal a,.nws a{transition:border-color .15s,box-shadow .15s}.gal a:hover,.nws a:hover{box-shadow:0 12px 28px -16px rgba(12,27,46,.3)}
+.tbl th{border-bottom:1px solid var(--ink)}
+.kv2 div:first-child,.newsl,.ovw,.faq,.ch3,.dots>div,.sim .sl,.stepl{border-top-width:1px}
+.case-box{border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(12,27,46,.25)}
+.d-contact{background:var(--navy);color:#fff;padding:80px 0}.d-contact dl{color:#AEB8C6}.d-contact dd{color:#fff}.d-contact .btn.fill{background:#fff;border-color:#fff;color:var(--navy)}.d-contact .btn.fill:hover{background:#E3E7EC}
+footer{background:#081320;color:#93A0B0;border-top:0;padding:56px 0 72px}footer h4{color:#fff}footer .logo img{filter:brightness(0) invert(1)}
+.dark{background:var(--navy);color:#fff}.dark .mv span,.dark .cap{color:#AEB8C6}.dark .txtlink{color:#fff}.dark .chk{color:#111820}.dark .mv video{box-shadow:none}
+.row .fig{display:grid;grid-template-columns:64px 1fr;gap:4px 18px;align-items:center}.row .fig svg{grid-row:1/3;width:64px;height:64px}.row .fig b{font-size:32px;align-self:end}.row .fig span{margin:0;align-self:start}
+.topo{max-width:780px}.topo svg{display:block;width:100%;height:auto}
+@media(min-width:861px){
+ .nav{height:80px}section{padding:112px 0}.d-hero{padding:120px 0 104px}.d-hero h1{font-size:58px}.d-hero p{font-size:18.5px;line-height:1.75}
+ .row{padding:38px 0}.row h3{font-size:26px}.ds{padding:72px 0}.ds h2{font-size:27px}.pgh{padding:88px 0 52px}.pgh h1{font-size:48px;letter-spacing:-.04em}
+}
+@media(max-width:860px){.row .fig{grid-template-columns:52px 1fr}.row .fig svg{width:52px;height:52px}.row .fig b{font-size:27px}.d-contact{padding:56px 0}footer{padding:44px 0 56px}}
+
+.d-hero.hd{background:var(--navy);color:#fff;border-bottom:0}
+.d-hero.hd p{color:#B7C1CE}.d-hero.hd .txtlink{color:#fff}
+.d-hero.hd .bav figcaption{color:#93A0B0}.d-hero.hd .bav .bx{box-shadow:0 30px 60px -30px rgba(0,0,0,.65)}
+.d-hero.hd .bav input{accent-color:#fff}.d-hero.hd .chk{color:#111820}
+.d-hero.hd .mt{background:#0F2238;border-color:#22364F}.d-hero.hd .mt svg{background:#0B1A2C;border-color:#22364F}
+.d-hero.hd .mt .mh,.d-hero.hd .mt .cap,.d-hero.hd .mt .lg2{color:#93A0B0}
+.d-hero.hd .mt polyline:nth-of-type(2){stroke:#fff}.d-hero.hd .mt .lg2 span:nth-child(2) i{background:#fff !important}
+.hk{display:flex;gap:36px;margin:28px 0 30px;border-top:1px solid #22364F;padding-top:22px}
+.hk dt{font-size:12.5px;color:#93A0B0}.hk dd{font-size:24px;font-weight:700;letter-spacing:-.02em;margin-top:2px;white-space:nowrap}
+.hkn{font-size:12.5px;color:#7F8C9C;margin:-14px 0 26px}
+.row .fig svg circle+circle{transition:stroke-dasharray 1.1s ease}
+.rs{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;margin-top:36px;align-items:start}
+.rs .phf{max-width:none}
+.rp{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:center;margin-bottom:24px}
+.rp img{width:96px;height:96px;object-fit:cover;display:block}
+.rp i{font-style:normal;font-size:13.5px;color:var(--sub);display:block}.rp b{font-size:20px;display:block}.rp span{font-size:15px;color:var(--sub);display:block;margin-top:2px}
+.mk{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;vertical-align:-1px}
+.mk.y{background:var(--navy)}.mk.n{border:1.5px solid #9AA3AE}
+.mxn{font-size:14px;color:var(--sub);margin-top:14px;max-width:780px}
+.pipx .flowd>div{cursor:pointer;transition:background .15s}
+.pipx .flowd>div.act{outline:2px solid var(--accent);outline-offset:-2px}
+.pxd{max-width:780px;border:1px solid var(--line);border-top:0;padding:20px 22px;background:#fff}
+.pxd b{display:block;font-size:18px}.pxd i{font-style:normal;font-size:13.5px;color:var(--sub)}.pxd p{margin:8px 0 0;font-size:16px;color:#16202B;max-width:none}
+.pn{border-top:1px solid var(--line)}
+.pn .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:26px;padding-bottom:26px}
+.pn a{display:block;min-height:48px}.pn i{font-style:normal;font-size:13px;color:var(--sub);display:block}.pn b{font-size:17px}
+.pn a:last-child{text-align:right;margin-left:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:12px 16px;z-index:50;font-weight:600}
+.skip:focus{left:8px;top:8px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(min-width:861px){.d-hero.hd .g{grid-template-columns:1.08fr 1fr;gap:64px}.d-hero.hd{padding:104px 0 96px}.d-hero.hd h1{font-size:50px}}
+@media(max-width:860px){
+ .hk{gap:14px 22px;flex-wrap:wrap}.hk dd{font-size:21px}
+ .rs{grid-template-columns:1fr;gap:26px;margin-top:24px}
+ .pn .wrap{padding-top:18px;padding-bottom:18px}.pn b{font-size:16px}
+ .pxd{padding:16px 18px}
+}
+
+.form .opts span{cursor:pointer}
+.form button.btn{font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.form button.btn[disabled]{opacity:.55;cursor:default}
+.form .cag{display:block;margin-top:20px}
+.cmsg{font-size:14.5px;color:#B8480C;min-height:22px;margin-top:12px}
+.cmsg.ok{color:var(--navy);font-weight:600}
+.cnote{font-size:14px;color:var(--sub);margin-top:6px;max-width:none}
+.cnote a{text-decoration:underline}
+
+.note{font-size:12px}</style><link rel="canonical" href="https://bigtablet.com/product.html">
+</head><body><a class="skip" href="#main">본문 바로가기</a>
+<header><div class="wrap nav"><a class="logo" href="index.html"><img src="../assets/logo-black.png" alt="빅태블릿"></a><ul><li><a href="technology.html">기술</a></li><li><a href="product.html" class=on>제품</a></li><li><a href="applications.html">적용 분야</a></li><li><a href="about.html">회사</a></li><li><a href="recruit.html">인재 채용</a></li></ul><a class="cta" href="contact.html">문의</a><button class="mbtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><b>메뉴</b><i></i></button></div><nav class="mnav" id="mnav" aria-label="전체 메뉴"><a href="technology.html">기술<span>→</span></a><a href="product.html">제품<span>→</span></a><a href="applications.html">적용 분야<span>→</span></a><a href="about.html">회사<span>→</span></a><a href="recruit.html">인재 채용<span>→</span></a><a href="contact.html">문의<span>→</span></a></nav></header><script data-cfasync="false">(function(){var h=document.querySelector("header"),b=h.querySelector(".mbtn");b.addEventListener("click",function(){var o=h.classList.toggle("open");b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"메뉴 닫기":"메뉴 열기");b.querySelector("b").textContent=o?"닫기":"메뉴"})})()</script>
+<div id="main" class="pgh"><div class="wrap"><div class="crumb">제품</div><h1>전송 장치와 복원 소프트웨어</h1><p class="lead">영상 경량화 기술을 탑재한 전송 장치와 복원 소프트웨어입니다. 카메라와 분석 서버 사이에 설치해 같은 회선으로 더 많은 카메라 영상을 보냅니다.</p><div class="subnav"><a href="product.html" class=on>제품 개요</a><a href="product-device.html">전송 장치</a><a href="product-software.html">복원 소프트웨어</a></div></div></div><div class="ds"><div class="wrap g"><h2>현장 과제<small>회선 용량과 카메라 수</small></h2><div><p>FHD 카메라 1대는 사람이 보는 화질 기준으로 약 4Mbps를 전송합니다. 100Mbps 회선 1개에는 카메라 25대가 들어가고, 40대를 연결하려면 160Mbps가 필요합니다.</p><p>건설 현장처럼 무선 회선을 쓰는 곳은 회선을 늘리기 어렵습니다. 회선 용량을 넘으면 영상이 분석 서버에 늦게 도착해 실시간 분석이 어려워집니다.</p></div></div></div><div class="ds"><div class="wrap g"><h2>기존 대응<small>방법과 한계</small></h2><div><table class="tbl"><tr><th style="width:200px">기존 대응</th><th>방법</th><th>한계</th></tr><tr><td data-l="기존 대응">회선 증설</td><td data-l="방법">회선을 추가해 전송 용량 확대</td><td data-l="한계">공사비 발생. 무선 · 이동 현장은 증설 곤란</td></tr><tr><td data-l="기존 대응">카메라 수 · 화질 축소</td><td data-l="방법">카메라를 줄이거나 해상도와 초당 장수를 낮춤</td><td data-l="한계">감시 구역 축소, 작은 대상의 인식 저하</td></tr><tr><td data-l="기존 대응">현장마다 분석 장치 배치</td><td data-l="방법">영상을 보내지 않고 카메라 옆에서 분석</td><td data-l="한계">장치마다 설치 · 전원 · 유지 관리 필요. 여러 카메라를 함께 보는 분석 곤란</td></tr></table></div></div></div><div class="ds"><div class="wrap g"><h2>실제 처리 화면<small>원본과 압축 후</small></h2><div><figure class="bav"><div class="bx" style="aspect-ratio:960/540"><video class="a" src="../assets/site/ba_station_a.mp4" poster="../assets/site/ba_station_a.jpg" autoplay muted playsinline preload="metadata" aria-label="원본 영상"></video><div class="cl"><video class="b" src="../assets/site/ba_station_b.mp4" poster="../assets/site/ba_station_b.jpg" autoplay muted playsinline preload="metadata" aria-label="압축 후 영상"></video></div><span class="ta">원본</span><span class="tb">압축 후</span><i class="dv"></i></div><input type="range" min="0" max="100" value="50" aria-label="비교 위치 조절"><div class="mt"><div class="mh" style="margin-top:0">누적 전송량이 쌓이는 모습(재생 위치에 맞춰 이동)</div><svg viewBox="0 0 600 150" preserveAspectRatio="none" role="img" aria-label="누적 전송량 그래프"><polyline points="0.0,134.6 5.0,134.6 9.9,133.7 14.9,133.7 19.8,131.7 24.8,131.7 29.8,130.6 34.7,129.8 39.7,127.5 44.6,127.4 49.6,127.3 54.5,126.5 59.5,126.4 64.5,124.3 69.4,123.7 74.4,123.6 79.3,122.4 84.3,122.4 89.3,119.9 94.2,119.9 99.2,118.8 104.1,118.7 109.1,116.3 114.0,116.2 119.0,115.2 124.0,115.2 128.9,113.0 133.9,113.0 138.8,112.0 143.8,111.9 148.8,104.5 153.7,103.6 158.7,103.6 163.6,101.4 168.6,101.4 173.6,101.4 178.5,100.1 183.5,100.1 188.4,97.5 193.4,97.3 198.3,97.0 203.3,96.4 208.3,95.0 213.2,94.4 218.2,91.9 223.1,91.8 228.1,90.2 233.1,89.5 238.0,89.5 243.0,88.2 247.9,88.2 252.9,85.7 257.9,85.5 262.8,85.4 267.8,84.3 272.7,83.6 277.7,81.0 282.6,80.9 287.6,80.6 292.6,79.9 297.5,72.0 302.5,71.9 307.4,70.9 312.4,70.3 317.4,69.2 322.3,68.6 327.3,66.4 332.2,66.4 337.2,65.5 342.1,65.4 347.1,63.4 352.1,62.8 357.0,62.0 362.0,61.9 366.9,59.5 371.9,58.9 376.9,57.9 381.8,57.8 386.8,55.5 391.7,55.0 396.7,54.1 401.7,54.0 406.6,51.9 411.6,51.9 416.5,50.8 421.5,50.7 426.4,48.5 431.4,48.4 436.4,47.5 441.3,46.9 446.3,39.3 451.2,38.8 456.2,38.8 461.2,37.9 466.1,37.9 471.1,35.8 476.0,35.6 481.0,35.5 486.0,34.6 490.9,34.5 495.9,32.6 500.8,32.4 505.8,32.4 510.7,30.9 515.7,30.1 520.7,27.6 525.6,27.4 530.6,27.3 535.5,27.2 540.5,26.1 545.5,26.1 550.4,23.9 555.4,23.7 560.3,23.0 565.3,22.1 570.2,22.0 575.2,19.7 580.2,19.6 585.1,18.4 590.1,17.6 595.0,10.1 600.0,10.0" fill="none" stroke="#9AA3AE" stroke-width="2.5" vector-effect="non-scaling-stroke"/><polyline points="0.0,139.4 5.0,139.3 9.9,139.0 14.9,139.0 19.8,138.2 24.8,138.2 29.8,137.7 34.7,137.7 39.7,136.6 44.6,136.5 49.6,136.2 54.5,136.2 59.5,135.2 64.5,134.9 69.4,134.4 74.4,134.4 79.3,133.0 84.3,132.7 89.3,131.4 94.2,131.3 99.2,131.3 104.1,130.5 109.1,130.2 114.0,128.7 119.0,128.4 124.0,128.3 128.9,127.6 133.9,127.3 138.8,125.9 143.8,125.8 148.8,123.0 153.7,122.6 158.7,121.7 163.6,121.7 168.6,121.6 173.6,121.1 178.5,121.0 183.5,119.6 188.4,119.6 193.4,119.6 198.3,119.5 203.3,118.7 208.3,118.4 213.2,118.3 218.2,117.7 223.1,117.7 228.1,116.4 233.1,116.3 238.0,115.9 243.0,115.9 247.9,114.8 252.9,114.6 257.9,113.5 262.8,113.5 267.8,113.0 272.7,113.0 277.7,111.8 282.6,111.8 287.6,111.1 292.6,111.0 297.5,108.1 302.5,108.1 307.4,107.3 312.4,107.0 317.4,107.0 322.3,106.3 327.3,106.0 332.2,104.4 337.2,104.3 342.1,104.0 347.1,103.9 352.1,103.2 357.0,102.9 362.0,101.5 366.9,101.4 371.9,101.4 376.9,100.5 381.8,100.5 386.8,99.1 391.7,99.0 396.7,98.9 401.7,98.9 406.6,98.2 411.6,98.0 416.5,96.6 421.5,96.5 426.4,96.2 431.4,96.1 436.4,95.5 441.3,95.3 446.3,92.4 451.2,92.4 456.2,91.8 461.2,91.4 466.1,90.9 471.1,90.9 476.0,89.6 481.0,89.4 486.0,89.4 490.9,88.7 495.9,88.7 500.8,87.4 505.8,87.1 510.7,86.7 515.7,86.2 520.7,86.1 525.6,84.9 530.6,84.9 535.5,84.0 540.5,83.7 545.5,83.7 550.4,83.7 555.4,82.6 560.3,82.6 565.3,82.6 570.2,82.6 575.2,82.6 580.2,82.4 585.1,82.4 590.1,82.4 595.0,80.2 600.0,80.2" fill="none" stroke="#0C1B2E" stroke-width="2.5" vector-effect="non-scaling-stroke"/><line class="ph" x1="600" x2="600" y1="0" y2="150" stroke="#E8621A" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><div class="lg2"><span><i style="background:#9AA3AE"></i>원본</span><span><i style="background:#0C1B2E"></i>압축 후</span><span><i style="background:#E8621A"></i>재생 위치</span></div><div class="mh">프레임마다 보낸 양</div><svg class="fr" viewBox="0 0 600 70" preserveAspectRatio="none" role="img" aria-label="프레임별 전송량 그래프"><path d="M0,70 L0.0,10.0 L4.9,10.0 L4.9,69.7 L9.8,69.7 L9.8,63.1 L14.8,63.1 L14.8,69.5 L19.7,69.5 L19.7,54.3 L24.6,54.3 L24.6,69.4 L29.5,69.4 L29.5,61.2 L34.4,61.2 L34.4,64.0 L39.3,64.0 L39.3,51.0 L44.3,51.0 L44.3,69.3 L49.2,69.3 L49.2,69.1 L54.1,69.1 L54.1,63.5 L59.0,63.5 L59.0,69.6 L63.9,69.6 L63.9,52.7 L68.9,52.7 L68.9,64.6 L73.8,64.6 L73.8,69.5 L78.7,69.5 L78.7,60.6 L83.6,60.6 L83.6,69.4 L88.5,69.4 L88.5,49.8 L93.4,49.8 L93.4,69.7 L98.4,69.7 L98.4,61.3 L103.3,61.3 L103.3,69.5 L108.2,69.5 L108.2,50.0 L113.1,50.0 L113.1,69.5 L118.0,69.5 L118.0,62.0 L123.0,62.0 L123.0,69.7 L127.9,69.7 L127.9,52.2 L132.8,52.2 L132.8,69.7 L137.7,69.7 L137.7,62.0 L142.6,62.0 L142.6,69.6 L147.5,69.6 L147.5,9.5 L152.5,9.5 L152.5,63.2 L157.4,63.2 L157.4,69.6 L162.3,69.6 L162.3,52.5 L167.2,52.5 L167.2,69.8 L172.1,69.8 L172.1,69.7 L177.0,69.7 L177.0,59.7 L182.0,59.7 L182.0,69.7 L186.9,69.7 L186.9,49.3 L191.8,49.3 L191.8,67.9 L196.7,67.9 L196.7,67.7 L201.6,67.7 L201.6,64.8 L206.6,64.8 L206.6,59.3 L211.5,59.3 L211.5,65.0 L216.4,65.0 L216.4,49.3 L221.3,49.3 L221.3,69.4 L226.2,69.4 L226.2,56.7 L231.1,56.7 L231.1,64.7 L236.1,64.7 L236.1,69.5 L241.0,69.5 L241.0,59.9 L245.9,59.9 L245.9,69.7 L250.8,69.7 L250.8,49.5 L255.7,49.5 L255.7,68.5 L260.7,68.5 L260.7,69.7 L265.6,69.7 L265.6,60.8 L270.5,60.8 L270.5,64.5 L275.4,64.5 L275.4,48.3 L280.3,48.3 L280.3,69.9 L285.2,69.9 L285.2,67.6 L290.2,67.6 L290.2,63.6 L295.1,63.6 L295.1,6.0 L300.0,6.0 L300.0,69.7 L304.9,69.7 L304.9,61.1 L309.8,61.1 L309.8,65.6 L314.8,65.6 L314.8,60.8 L319.7,60.8 L319.7,65.5 L324.6,65.5 L324.6,52.0 L329.5,52.0 L329.5,69.6 L334.4,69.6 L334.4,62.6 L339.3,62.6 L339.3,69.6 L344.3,69.6 L344.3,53.3 L349.2,53.3 L349.2,65.8 L354.1,65.8 L354.1,63.0 L359.0,63.0 L359.0,69.7 L363.9,69.7 L363.9,50.2 L368.9,50.2 L368.9,65.2 L373.8,65.2 L373.8,61.7 L378.7,61.7 L378.7,69.6 L383.6,69.6 L383.6,51.0 L388.5,51.0 L388.5,65.8 L393.4,65.8 L393.4,63.0 L398.4,63.0 L398.4,69.2 L403.3,69.2 L403.3,53.0 L408.2,53.0 L408.2,69.4 L413.1,69.4 L413.1,61.2 L418.0,61.2 L418.0,69.4 L423.0,69.4 L423.0,51.8 L427.9,51.8 L427.9,69.6 L432.8,69.6 L432.8,62.6 L437.7,62.6 L437.7,65.3 L442.6,65.3 L442.6,8.0 L447.5,8.0 L447.5,65.9 L452.5,65.9 L452.5,69.8 L457.4,69.8 L457.4,63.3 L462.3,63.3 L462.3,69.7 L467.2,69.7 L467.2,52.7 L472.1,52.7 L472.1,68.3 L477.0,68.3 L477.0,69.3 L482.0,69.3 L482.0,63.0 L486.9,63.0 L486.9,69.3 L491.8,69.3 L491.8,53.9 L496.7,53.9 L496.7,69.1 L501.6,69.1 L501.6,69.4 L506.6,69.4 L506.6,58.4 L511.5,58.4 L511.5,63.3 L516.4,63.3 L516.4,49.7 L521.3,49.7 L521.3,68.3 L526.2,68.3 L526.2,69.2 L531.1,69.2 L531.1,69.2 L536.1,69.2 L536.1,61.3 L541.0,61.3 L541.0,69.7 L545.9,69.7 L545.9,51.9 L550.8,51.9 L550.8,68.6 L555.7,68.6 L555.7,64.6 L560.7,64.6 L560.7,62.2 L565.6,62.2 L565.6,69.5 L570.5,69.5 L570.5,50.8 L575.4,50.8 L575.4,69.5 L580.3,69.5 L580.3,60.6 L585.2,60.6 L585.2,63.4 L590.2,63.4 L590.2,8.7 L595.1,8.7 L595.1,69.3 L600.0,69.3 L600,70 Z" fill="#C9CFD6"/><path d="M0,70 L0.0,48.6 L4.9,48.6 L4.9,69.9 L9.8,69.9 L9.8,67.5 L14.8,67.5 L14.8,69.8 L19.7,69.8 L19.7,63.7 L24.6,63.7 L24.6,69.8 L29.5,69.8 L29.5,66.1 L34.4,66.1 L34.4,69.8 L39.3,69.8 L39.3,60.8 L44.3,60.8 L44.3,69.7 L49.2,69.7 L49.2,67.3 L54.1,67.3 L54.1,69.7 L59.0,69.7 L59.0,62.1 L63.9,62.1 L63.9,67.8 L68.9,67.8 L68.9,65.6 L73.8,65.6 L73.8,69.7 L78.7,69.7 L78.7,58.6 L83.6,58.6 L83.6,67.6 L88.5,67.6 L88.5,59.3 L93.4,59.3 L93.4,69.7 L98.4,69.7 L98.4,69.7 L103.3,69.7 L103.3,63.9 L108.2,63.9 L108.2,67.5 L113.1,67.5 L113.1,57.7 L118.0,57.7 L118.0,67.2 L123.0,67.2 L123.0,69.7 L127.9,69.7 L127.9,63.9 L132.8,63.9 L132.8,68.0 L137.7,68.0 L137.7,58.3 L142.6,58.3 L142.6,69.6 L147.5,69.6 L147.5,46.5 L152.5,46.5 L152.5,67.5 L157.4,67.5 L157.4,62.3 L162.3,62.3 L162.3,69.7 L167.2,69.7 L167.2,69.8 L172.1,69.8 L172.1,65.3 L177.0,65.3 L177.0,69.8 L182.0,69.8 L182.0,58.6 L186.9,58.6 L186.9,69.9 L191.8,69.9 L191.8,69.5 L196.7,69.5 L196.7,69.9 L201.6,69.9 L201.6,63.3 L206.6,63.3 L206.6,67.1 L211.5,67.1 L211.5,69.8 L216.4,69.8 L216.4,64.7 L221.3,64.7 L221.3,69.8 L226.2,69.8 L226.2,59.4 L231.1,59.4 L231.1,69.8 L236.1,69.8 L236.1,66.5 L241.0,66.5 L241.0,69.8 L245.9,69.8 L245.9,61.2 L250.8,61.2 L250.8,68.3 L255.7,68.3 L255.7,61.5 L260.7,61.5 L260.7,69.7 L265.6,69.7 L265.6,66.2 L270.5,66.2 L270.5,69.8 L275.4,69.8 L275.4,60.3 L280.3,60.3 L280.3,69.8 L285.2,69.8 L285.2,64.1 L290.2,64.1 L290.2,69.7 L295.1,69.7 L295.1,46.5 L300.0,46.5 L300.0,69.7 L304.9,69.7 L304.9,63.6 L309.8,63.6 L309.8,67.4 L314.8,67.4 L314.8,69.7 L319.7,69.7 L319.7,64.4 L324.6,64.4 L324.6,67.5 L329.5,67.5 L329.5,57.0 L334.4,57.0 L334.4,69.1 L339.3,69.1 L339.3,67.7 L344.3,67.7 L344.3,69.7 L349.2,69.7 L349.2,64.3 L354.1,64.3 L354.1,67.6 L359.0,67.6 L359.0,58.5 L363.9,58.5 L363.9,69.0 L368.9,69.0 L368.9,69.7 L373.8,69.7 L373.8,63.5 L378.7,63.5 L378.7,69.7 L383.6,69.7 L383.6,58.2 L388.5,58.2 L388.5,69.9 L393.4,69.9 L393.4,69.1 L398.4,69.1 L398.4,69.8 L403.3,69.8 L403.3,64.4 L408.2,64.4 L408.2,68.1 L413.1,68.1 L413.1,58.7 L418.0,58.7 L418.0,68.8 L423.0,68.8 L423.0,67.6 L427.9,67.6 L427.9,69.8 L432.8,69.8 L432.8,64.7 L437.7,64.7 L437.7,68.4 L442.6,68.4 L442.6,46.8 L447.5,46.8 L447.5,69.8 L452.5,69.8 L452.5,65.2 L457.4,65.2 L457.4,66.9 L462.3,66.9 L462.3,65.7 L467.2,65.7 L467.2,69.8 L472.1,69.8 L472.1,59.9 L477.0,59.9 L477.0,68.3 L482.0,68.3 L482.0,69.8 L486.9,69.8 L486.9,64.5 L491.8,64.5 L491.8,69.8 L496.7,69.8 L496.7,59.3 L501.6,59.3 L501.6,67.5 L506.6,67.5 L506.6,67.4 L511.5,67.4 L511.5,65.2 L516.4,65.2 L516.4,69.8 L521.3,69.8 L521.3,59.9 L526.2,59.9 L526.2,69.9 L531.1,69.9 L531.1,62.9 L536.1,62.9 L536.1,67.9 L541.0,67.9 L541.0,69.7 L545.9,69.7 L545.9,69.9 L550.8,69.9 L550.8,61.1 L555.7,61.1 L555.7,69.9 L560.7,69.9 L560.7,69.9 L565.6,69.9 L565.6,69.9 L570.5,69.9 L570.5,69.9 L575.4,69.9 L575.4,69.2 L580.3,69.2 L580.3,69.9 L585.2,69.9 L585.2,69.9 L590.2,69.9 L590.2,52.0 L595.1,52.0 L595.1,69.9 L600.0,69.9 L600,70 Z" fill="#0C1B2E"/><line class="ph" x1="600" x2="600" y1="0" y2="70" stroke="#E8621A" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><p class="cap">높이 솟은 곳은 화면 전체를 새로 보내는 키프레임입니다.</p><p class="cap">두 영상을 같은 HEVC 설정으로 인코딩했을 때 전송량이 쌓이는 모습입니다. 위 선이 원본, 아래 선이 압축 후입니다. 수치는 실제 부호화기 기록을 확인한 뒤 표기합니다.</p><script type="application/json">{"fps": 30, "a": [54578, 54868, 61170, 61622, 75886, 76453, 84481, 89929, 107249, 107846, 108648, 114597, 114977, 130681, 135594, 136054, 144584, 145099, 163443, 163733, 171654, 172103, 190326, 190759, 197994, 198303, 214477, 214747, 222009, 222337, 277399, 283589, 283915, 299843, 300011, 300296, 309622, 309927, 328763, 330678, 332753, 337499, 347235, 351824, 370609, 371122, 383183, 387976, 388469, 397686, 397939, 416617, 418007, 418269, 426595, 431598, 451293, 451421, 453606, 459461, 517680, 517940, 526005, 529997, 538321, 542407, 558771, 559161, 565871, 566272, 581454, 585289, 591643, 591894, 609946, 614333, 621909, 622234, 639474, 643316, 649715, 650438, 665880, 666449, 674461, 675028, 691579, 691943, 698711, 702947, 759306, 763074, 763280, 769379, 769607, 785386, 786913, 787580, 793944, 794613, 809216, 809996, 810569, 821166, 827284, 845779, 847362, 848076, 848779, 856697, 856930, 873410, 874714, 879592, 886643, 887089, 904580, 905032, 913564, 919575, 975338, 975952], "b": [19502, 19638, 21886, 22071, 27793, 28007, 31515, 31715, 40052, 40306, 42803, 43057, 50237, 52210, 56177, 56465, 66808, 68980, 78739, 78983, 79278, 84867, 87112, 98328, 100833, 101136, 106654, 108468, 119137, 119465, 140839, 143140, 150168, 150439, 150620, 154878, 155046, 165406, 165540, 165954, 166058, 172178, 174827, 175042, 179833, 180000, 189598, 189793, 192946, 193154, 201191, 202714, 210432, 210669, 214108, 214296, 223123, 223326, 228649, 228955, 250316, 250561, 256392, 258739, 259002, 264116, 266395, 278219, 279045, 281180, 281488, 286700, 288903, 299346, 300230, 300517, 306475, 306745, 317486, 317592, 318399, 318575, 323682, 325374, 335631, 336743, 338941, 339135, 343944, 345416, 366487, 366628, 371032, 373825, 377768, 377960, 387178, 388762, 388941, 393954, 394168, 403895, 406182, 408557, 412897, 413065, 422237, 422349, 428794, 430715, 430998, 431119, 439207, 439302, 439377, 439487, 439534, 440304, 440373, 440451, 456809, 456909], "k": [41, 41, 41, 41, 41, 41, 41, 40, 41, 40, 40, 40, 40, 40, 40, 39, 39, 29, 28, 28, 28, 28, 28, 28, 28, 28, 28, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 28, 29, 29, 29, 28, 28, 28, 28, 28, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 27, 28, 28, 27, 27, 28, 28, 28, 28, 27, 27, 27, 28, 27, 27, 28, 28, 28, 29, 29, 29, 30, 30, 30, 30, 30, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 28, 28, 25, 25, 24, 32, 32, 32, 32, 31, 31, 31, 31, 31, 31, 30, 30]}</script></div><figcaption>실제 처리 화면입니다. 왼쪽은 원본, 오른쪽은 사람이 있는 영역만 남긴 압축 후 화면입니다.</figcaption></figure><script data-cfasync="false">document.querySelectorAll(".bav").forEach(function(w){if(w.dataset.on)return;w.dataset.on=1;var a=w.querySelector("video.a"),b=w.querySelector("video.b"),r=w.querySelector("input"),x=w.querySelector(".bx");function u(){x.style.setProperty("--x",r.value+"%")}r.addEventListener("input",u);u();function go(){a.currentTime=0;b.currentTime=0;a.play();b.play()}a.addEventListener("ended",go);if("IntersectionObserver" in window){new IntersectionObserver(function(e){e.forEach(function(t){if(t.isIntersecting){a.play();b.play()}else{a.pause();b.pause()}})}).observe(w)}var m=w.querySelector(".mt");if(!m)return;var d=JSON.parse(m.querySelector("script").textContent),n=d.a.length,q=function(c){return m.querySelector(c)},phs=m.querySelectorAll(".ph"),last=-1;function kb(v){return Math.round(v/1024).toLocaleString()+" KB"}function ks(v,i){return "평균 "+Math.round(v*8/((i+1)/d.fps)/1000).toLocaleString()+" kbps"}function tick(){var i=Math.min(n-1,Math.max(0,Math.floor(a.currentTime*d.fps)));if(i!==last){last=i;if(q(".va")){q(".va").textContent=kb(d.a[i]);q(".vb").textContent=kb(d.b[i]);q(".ka").textContent=ks(d.a[i],i);q(".kb").textContent=ks(d.b[i],i);q(".vd").textContent=Math.round((1-d.b[i]/d.a[i])*100)+"% 적음"}var px=i/(n-1)*600;phs.forEach(function(e){e.setAttribute("x1",px);e.setAttribute("x2",px)});if(d.k&&q(".vk")){q(".vk").textContent=d.k[i]+"%"}}requestAnimationFrame(tick)}tick()});</script></div></div></div><div class="ds"><div class="wrap g"><h2>기존 대응과 비교<small>조건별로 본 차이</small></h2><div><table class="tbl"><tr><th style="width:230px">조건</th><th>회선 증설</th><th>카메라 · 화질 축소</th><th>현장마다 분석 장치</th><th>빅태블릿</th></tr><tr><td data-l="조건">회선 공사 없이 적용</td><td data-l="회선 증설"><i class="mk n"></i>곤란</td><td data-l="카메라 · 화질 축소"><i class="mk y"></i>가능</td><td data-l="현장마다 분석 장치"><i class="mk y"></i>가능</td><td data-l="빅태블릿"><i class="mk y"></i>가능</td></tr><tr><td data-l="조건">카메라 수와 감시 구역 유지</td><td data-l="회선 증설"><i class="mk y"></i>가능</td><td data-l="카메라 · 화질 축소"><i class="mk n"></i>곤란</td><td data-l="현장마다 분석 장치"><i class="mk y"></i>가능</td><td data-l="빅태블릿"><i class="mk y"></i>가능</td></tr><tr><td data-l="조건">여러 카메라를 함께 보는 분석</td><td data-l="회선 증설"><i class="mk y"></i>가능</td><td data-l="카메라 · 화질 축소"><i class="mk y"></i>가능</td><td data-l="현장마다 분석 장치"><i class="mk n"></i>곤란</td><td data-l="빅태블릿"><i class="mk y"></i>가능</td></tr><tr><td data-l="조건">무선 · 이동 현장 적용</td><td data-l="회선 증설"><i class="mk n"></i>곤란</td><td data-l="카메라 · 화질 축소"><i class="mk y"></i>가능</td><td data-l="현장마다 분석 장치"><i class="mk y"></i>가능</td><td data-l="빅태블릿"><i class="mk y"></i>가능</td></tr></table><p class="mxn">위 표의 기존 대응은 앞 구역의 한계를 조건별로 다시 적은 것입니다. 빅태블릿 열은 개발 중인 제품의 설계 목표이며 현장 실증으로 확인합니다.</p></div></div></div><div class="ds"><div class="wrap g"><h2>제품 구성<small>카메라와 분석 서버 사이</small></h2><div><div class="topo"><svg viewBox="0 0 780 262" role="img" aria-label="카메라 8대가 전송 장치 1대를 거쳐 분석 서버로 이어지는 구성도" font-family="Pretendard,sans-serif"><rect x="10" y="8" width="40" height="20" fill="#fff" stroke="#111820" stroke-width="1.5"/><circle cx="30" cy="18" r="5" fill="#111820"/><path d="M50 18L200 130" stroke="#9AA3AE" stroke-width="1.2" fill="none"/><rect x="10" y="39" width="40" height="20" fill="#fff" stroke="#111820" stroke-width="1.5"/><circle cx="30" cy="49" r="5" fill="#111820"/><path d="M50 49L200 130" stroke="#9AA3AE" stroke-width="1.2" fill="none"/><rect x="10" y="70" width="40" height="20" fill="#fff" stroke="#111820" stroke-width="1.5"/><circle cx="30" cy="80" r="5" fill="#111820"/><path d="M50 80L200 130" stroke="#9AA3AE" stroke-width="1.2" fill="none"/><rect x="10" y="101" width="40" height="20" fill="#fff" stroke="#111820" stroke-width="1.5"/><circle cx="30" cy="111" r="5" fill="#111820"/><path d="M50 111L200 130" stroke="#9AA3AE" stroke-width="1.2" fill="none"/><rect x="10" y="132" width="40" height="20" fill="#fff" stroke="#111820" stroke-width="1.5"/><circle cx="30" cy="142" r="5" fill="#111820"/><path d="M50 142L200 130" stroke="#9AA3AE" stroke-width="1.2" fill="none"/><rect x="10" y="163" width="40" height="20" fill="#fff" stroke="#111820" stroke-width="1.5"/><circle cx="30" cy="173" r="5" fill="#111820"/><path d="M50 173L200 130" stroke="#9AA3AE" stroke-width="1.2" fill="none"/><rect x="10" y="194" width="40" height="20" fill="#fff" stroke="#111820" stroke-width="1.5"/><circle cx="30" cy="204" r="5" fill="#111820"/><path d="M50 204L200 130" stroke="#9AA3AE" stroke-width="1.2" fill="none"/><rect x="10" y="225" width="40" height="20" fill="#fff" stroke="#111820" stroke-width="1.5"/><circle cx="30" cy="235" r="5" fill="#111820"/><path d="M50 235L200 130" stroke="#9AA3AE" stroke-width="1.2" fill="none"/><rect x="200" y="87" width="170" height="86" fill="#0C1B2E"/><text x="285" y="137" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">전송 장치</text><path d="M370 130H470" stroke="#111820" stroke-width="2" stroke-dasharray="7 6"/><text x="420" y="116" text-anchor="middle" fill="#5B6470" font-size="19" font-weight="600">회선</text><rect x="470" y="87" width="170" height="86" fill="#fff" stroke="#111820" stroke-width="1.5"/><text x="555" y="137" text-anchor="middle" fill="#111820" font-size="22" font-weight="700">분석 서버</text><path d="M640 130H668M660 123l8 7-8 7" stroke="#111820" stroke-width="2" fill="none"/><rect x="670" y="87" width="100" height="86" fill="#F5F6F8" stroke="#111820" stroke-width="1.5"/><text x="720" y="137" text-anchor="middle" fill="#111820" font-size="21" font-weight="700">AI 분석</text></svg><p class="cap" style="margin:10px 0 26px">카메라 8대 안팎이 전송 장치 1대에 연결됩니다(동시 압축 기준). 전송 장치가 인식 대상을 선별해 압축하고, 분석 서버의 복원 소프트웨어가 AI 분석용 영상으로 복원합니다.</p></div><div class="flowd" style="--n:5"><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg><span class="k">현장</span><b>카메라 영상</b><span>FHD 원본</span></div><div class="own"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span class="k">당사 제품 · 전송 장치</span><b>인식 대상 선별과 압축</b><span>카메라 옆에 설치</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a13 13 0 0 1 18 0M6 12.5a9 9 0 0 1 12 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1"/></svg><span class="k">회선</span><b>압축 데이터 전송</b><span>무선 · 유선</span></div><div class="own"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="6"/><rect x="4" y="14" width="16" height="6"/><path d="M7.5 7h.01M7.5 17h.01"/></svg><span class="k">당사 제품 · 복원 소프트웨어</span><b>AI 분석용 복원</b><span>분석 서버에 설치</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4"/><circle cx="12" cy="12" r="3"/></svg><span class="k">AI 분석</span><b>검출 · 추적 · 판독</b><span>솔루션 기업의 분석 기능</span></div></div><p style="margin-top:22px">전송 장치는 카메라 옆에 설치하며 1대가 카메라 8대 안팎을 담당합니다(동시 압축 기준). 복원 소프트웨어는 분석 서버에 설치하고, 사람이 확인해야 하는 구간은 시청용으로 복원합니다. 검출, 추적, 판독 같은 분석 기능은 영상 AI 솔루션 기업의 것을 그대로 씁니다.</p></div></div></div><div class="ds"><div class="wrap g"><h2>공급 범위<small>항목과 내용</small></h2><div><table class="tbl"><tr><th style="width:200px">항목</th><th>내용</th><th style="width:160px">형태</th></tr><tr><td data-l="항목"><a class="txtlink" href="product-device.html">전송 장치</a></td><td data-l="내용">인식 대상 선별과 압축. 카메라 옆 설치</td><td data-l="형태">장치</td></tr><tr><td data-l="항목"><a class="txtlink" href="product-software.html">복원 소프트웨어</a></td><td data-l="내용">AI 분석용 복원, 필요 구간의 시청용 복원. 분석 서버 설치</td><td data-l="형태">소프트웨어</td></tr><tr><td data-l="항목">공급 대상</td><td data-l="내용">영상 AI · 스마트팩토리 솔루션 기업, 회선이 부족한 현장</td><td data-l="형태">협의</td></tr><tr><td data-l="항목">가격</td><td data-l="내용">현장 실증에서 확정</td><td data-l="형태">협의</td></tr></table></div></div></div><div class="ds"><div class="wrap g"><h2>전송 대수 비교<small>카메라를 한 대씩 연결할 때</small></h2><div><div class="sim"><div class="sl" id="sa"><h5>기존 방식 · 카메라 1대 4Mbps</h5><div class="pipe"><i></i></div><div class="sn"><b>0</b>대 연결 · 회선 사용 <span>0</span> / 100Mbps</div><div class="cams"></div><em></em></div><div class="sl on" id="sb"><h5>빅태블릿 기술 적용 · 카메라 1대 0.6Mbps</h5><div class="pipe"><i></i></div><div class="sn"><b>0</b>대 연결 · 회선 사용 <span>0</span> / 100Mbps</div><div class="cams"></div><em></em></div></div><div class="simx"><button type="button" id="sgo">다시 보기</button><p class="cap">카메라를 한 대씩 연결할 때 100Mbps 회선 1개가 차는 모습입니다. 카메라 1대 전송량 4Mbps(FHD 전형값)와 0.6Mbps(자체 실측)로 계산했습니다.</p></div><script data-cfasync="false">(function(){var A=document.getElementById("sa"),B=document.getElementById("sb");if(!A)return;var n=0,t=null,MAX=166;function $(r,s){return r.querySelector(s)}function draw(){var ca=Math.min(n,25),ua=Math.min(100,n*4),ub=Math.round(n*6)/10;$(A,".pipe i").style.width=ua+"%";$(B,".pipe i").style.width=Math.min(100,ub)+"%";$(A,"b").textContent=ca;$(B,"b").textContent=n;$(A,".sn span").textContent=ua;$(B,".sn span").textContent=ub;A.classList.toggle("full",n>=25);$(A,"em").textContent=n>25?"회선이 가득 차 "+(n-25)+"대는 연결하지 못함":(n==25?"25대에서 회선이 가득 참":"");$(B,"em").textContent=n>=MAX?"같은 회선에 166대 연결":""}function add(){n++;var a=document.createElement("i");if(n>25)a.className="w";$(A,".cams").appendChild(a);$(B,".cams").appendChild(document.createElement("i"));draw();if(n>=MAX){clearInterval(t);t=null}}function start(){if(t)clearInterval(t);n=0;$(A,".cams").innerHTML="";$(B,".cams").innerHTML="";draw();if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){while(n<MAX)add();return}t=setInterval(add,70)}document.getElementById("sgo").addEventListener("click",start);var done=false;if("IntersectionObserver" in window){new IntersectionObserver(function(e){if(e[0].isIntersecting&&!done){done=true;start()}},{threshold:.3}).observe(A)}else{start()}})();</script></div></div></div><div class="ds"><div class="wrap g"><h2>회선 계산<small>카메라 수와 회선 용량</small></h2><div><div class="calc"><label for="cn">카메라 수<b id="cnv">40</b>대</label><input id="cn" type="range" min="1" max="300" value="40"><label style="margin-top:16px">회선 용량</label><div class="caps"><button type="button" data-cap="50">50Mbps</button><button type="button" data-cap="100" class="on">100Mbps</button><button type="button" data-cap="300">300Mbps</button><button type="button" data-cap="1000">1Gbps</button></div><div class="cr over" id="r1"><span>기존 방식<em>카메라 1대 4Mbps</em></span><div class="t"><i style="width:100%"></i></div><b>160Mbps</b><u>회선 2개 필요</u></div><div class="cr" id="r2"><span>빅태블릿 기술 적용<em>카메라 1대 0.6Mbps</em></span><div class="t"><i style="width:24%"></i></div><b>24Mbps</b><u>회선 1개로 수용</u></div></div><p class="cap">카메라 1대 전송량에 대수를 곱한 계산값입니다. 4Mbps는 FHD 카메라의 전형값, 0.6Mbps는 자체 실측값입니다. 현장 영상 기준의 값은 실증에서 확인합니다.</p><script data-cfasync="false">(function(){var w=document.querySelector(".calc");if(!w)return;var n=w.querySelector("#cn"),nv=w.querySelector("#cnv"),cap=100,bs=w.querySelectorAll(".caps button");function f(v){return (Math.round(v*10)/10)+"Mbps"}function row(id,per){var r=w.querySelector(id),need=n.value*per,k=Math.ceil(need/cap);r.querySelector("i").style.width=Math.min(100,need/cap*100)+"%";r.querySelector("b").textContent=f(need);r.querySelector("u").textContent=k<=1?"회선 1개로 수용":"회선 "+k+"개 필요";r.classList.toggle("over",k>1)}function u(){nv.textContent=n.value;row("#r1",4);row("#r2",0.6)}n.addEventListener("input",u);bs.forEach(function(b){b.addEventListener("click",function(){cap=+b.dataset.cap;bs.forEach(function(x){x.classList.toggle("on",x===b)});u()})});u()})()</script></div></div></div><div class="ds"><div class="wrap g"><h2>현재 단계<small>개발과 실증</small></h2><div><p>전송 장치와 복원 소프트웨어는 개발 단계입니다. 성능 수치는 시험 영상 기준이며, 고객 현장 영상 기준의 절감 폭은 현장 실증에서 확인합니다.</p><p>회선이 부족한 현장을 가진 기업, 영상 AI 솔루션 기업과의 공동 실증 문의를 받습니다.</p><p><a class="txtlink" href="applications.html">적용 분야 보기</a></p></div></div></div><div class="ds"><div class="wrap g"><h2>자주 묻는 질문<small>도입 전에 묻는 내용</small></h2><div><div class="faq"><details><summary>기존 카메라를 바꿔야 합니까?</summary><p>아닙니다. 전송 장치를 카메라 옆에 두며, 카메라는 제조사와 무관하게 표준 연동 규격으로 연결합니다.</p></details><details><summary>쓰던 분석 소프트웨어를 바꿔야 합니까?</summary><p>아닙니다. 복원 소프트웨어가 압축 데이터를 AI 분석용 영상으로 복원하고, 검출 · 추적 · 판독은 쓰던 분석 기능을 그대로 씁니다.</p></details><details><summary>사람이 영상을 확인할 수 있습니까?</summary><p>예. 사람이 확인해야 하는 구간은 시청용으로 복원합니다.</p></details><details><summary>인식 정확도는 얼마나 달라집니까?</summary><p>KOLAS 공인시험(2026.1)에서 표준 시험 영상 12종 기준 인식 정확도 저하는 7.97%였습니다. 시험의 합격 기준은 20% 미만입니다.</p></details><details><summary>어떤 현장에 맞습니까?</summary><p>회선을 늘리기 어려운 현장입니다. 무선 회선을 쓰는 건설 현장, 해외 공장처럼 영상을 멀리 보내야 하는 곳이 먼저입니다.</p></details><details><summary>지금 도입할 수 있습니까?</summary><p>전송 장치와 복원 소프트웨어는 개발 단계입니다. 현장 실증을 함께할 기업의 문의를 받고 있습니다.</p></details></div></div></div></div><nav class="pn" aria-label="같은 묶음의 다른 쪽"><div class="wrap"><span></span><a href="product-device.html"><i>다음</i><b>전송 장치 →</b></a></div></nav><div class="d-contact"><div class="wrap g"><div><h2>공동 실증 및 도입 문의</h2><dl><div><dt>전화</dt><dd>053-424-9994</dd></div><div><dt>주소</dt><dd>대구광역시 동구 동대구로 465</dd></div></dl></div><a class="btn fill arr" href="contact.html">문의하기</a></div></div>
+<footer><div class="wrap"><div class="fg"><div><a class="logo" href="index.html"><img src="../assets/logo-black.png" alt="빅태블릿"></a><p style="margin-top:14px">주식회사 빅태블릿 · 대표 문지호 · 사업자등록번호 296-88-02418<br>대구광역시 동구 동대구로 465, 대구스케일업허브 912호 · 913호<br>대표 전화 053-424-9994</p></div><div><h4>기술</h4><ul><li><a href="technology.html">기술 개요</a></li><li><a href="research.html">연구 성과</a></li></ul></div><div><h4>제품 · 적용</h4><ul><li><a href="product.html">제품</a></li><li><a href="applications.html">적용 분야</a></li><li><a href="case-detail.html">구축 사례</a></li></ul></div><div><h4>회사</h4><ul><li><a href="about.html">회사 소개</a></li><li><a href="news.html">소식</a></li><li><a href="recruit.html">인재 채용</a></li><li><a href="contact.html">문의</a></li></ul></div></div></div></footer>
+</body></html>

@@ -93,15 +93,64 @@ describe("proxy", () => {
 		});
 	});
 
+	describe("2027 정적 사이트", () => {
+		it.each([
+			"/",
+			"/technology.html",
+			"/news-202609-green.html",
+		])("%s 는 그대로 통과시키고 정적 화면용 CSP 를 건다", (pathname) => {
+			const res = proxy(makeRequest(pathname)) as unknown as { headers: Headers };
+			expect(mockRedirect).not.toHaveBeenCalled();
+			// nonce 용 요청헤더 없이 통과
+			expect(mockNext).toHaveBeenCalledWith(undefined);
+			const csp = res.headers.get("Content-Security-Policy") ?? "";
+			expect(csp).toContain("script-src 'self' 'unsafe-inline'");
+			expect(csp).toContain("connect-src 'self' https://server.bigtablet.com");
+			expect(csp).not.toContain("nonce-");
+		});
+
+		it.each([
+			["/about", "/about.html"],
+			["/recruit", "/recruit.html"],
+			["/recruit/apply", "/recruit.html"],
+			["/news", "/news.html"],
+			["/news/12", "/news.html"],
+			["/blog", "/news.html"],
+			["/contact", "/contact.html"],
+		])("옛 경로 %s → %s 308 리다이렉트", (from, to) => {
+			proxy(makeRequest(from));
+			expect(mockRedirect).toHaveBeenCalledWith(expect.objectContaining({ pathname: to }), 308);
+		});
+
+		it("/index.html → / 308 리다이렉트", () => {
+			proxy(makeRequest("/index.html"));
+			expect(mockRedirect).toHaveBeenCalledWith(expect.objectContaining({ pathname: "/" }), 308);
+		});
+
+		it("하위 경로의 .html 은 정적 화면으로 보지 않는다", () => {
+			proxy(makeRequest("/policies/privacy.html"));
+			const opts = mockNext.mock.calls[0]?.[0] as { request: { headers: Headers } } | undefined;
+			expect(opts?.request.headers.get("x-nonce")).toBeTruthy();
+		});
+
+		it("정적 화면 파일과 자산 경로(/site/, /assets/)는 matcher 에서 제외한다", () => {
+			const matcher = new RegExp(`^${config.matcher[0]}$`);
+			expect(matcher.test("/site/index.html")).toBe(false);
+			expect(matcher.test("/assets/site/ba_station_a.mp4")).toBe(false);
+			expect(matcher.test("/technology.html")).toBe(true);
+			expect(matcher.test("/")).toBe(true);
+		});
+	});
+
 	describe("non-locale paths", () => {
-		it("/about → NextResponse.next()", () => {
-			proxy(makeRequest("/about"));
+		it("/policies/privacy → NextResponse.next()", () => {
+			proxy(makeRequest("/policies/privacy"));
 			expect(mockNext).toHaveBeenCalled();
 			expect(mockRedirect).not.toHaveBeenCalled();
 		});
 
 		it("요청헤더에 CSP를 설정해 Next가 스크립트에 nonce를 부착하게 한다", () => {
-			proxy(makeRequest("/about"));
+			proxy(makeRequest("/policies/privacy"));
 
 			const opts = mockNext.mock.calls[0]?.[0] as { request: { headers: Headers } } | undefined;
 			const requestCsp = opts?.request.headers.get("Content-Security-Policy");
@@ -116,7 +165,7 @@ describe("proxy", () => {
 
 	describe("locale cookie", () => {
 		it("쿠키가 없으면 Accept-Language 기반으로 설정한다", () => {
-			proxy(makeRequest("/about", "", { acceptLanguage: "ko-KR,ko;q=0.9" }));
+			proxy(makeRequest("/policies/privacy", "", { acceptLanguage: "ko-KR,ko;q=0.9" }));
 			expect(mockCookies.has("NEXT_LOCALE")).toBe(true);
 			expect(mockCookies.get("NEXT_LOCALE")).toMatchObject({
 				value: "ko",
@@ -124,12 +173,12 @@ describe("proxy", () => {
 		});
 
 		it("쿠키가 있으면 건드리지 않는다", () => {
-			proxy(makeRequest("/about", "", { localeCookie: "ko" }));
+			proxy(makeRequest("/policies/privacy", "", { localeCookie: "ko" }));
 			expect(mockCookies.has("NEXT_LOCALE")).toBe(false);
 		});
 
 		it("지원하지 않는 언어이면 기본값 en을 설정한다", () => {
-			proxy(makeRequest("/about", "", { acceptLanguage: "fr-FR,fr;q=0.9" }));
+			proxy(makeRequest("/policies/privacy", "", { acceptLanguage: "fr-FR,fr;q=0.9" }));
 			expect(mockCookies.get("NEXT_LOCALE")).toMatchObject({
 				value: "en",
 			});

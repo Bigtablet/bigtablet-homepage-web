@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const LAST_MODIFIED = "2026-03-11";
+const LAST_MODIFIED = "2026-11-30";
 
 export default function sitemap(): MetadataRoute.Sitemap {
 	const baseUrl = "https://bigtablet.com";

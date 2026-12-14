@@ -9,3 +9,9 @@ overrides:
   'js-yaml@<4.2.0': '^4.2.0'
   '@babel/core@<7.29.6': '^7.29.6'
   '@opentelemetry/core@<2.8.0': '^2.8.0'
+  # GHSA-3g3m-2fjr-6pw4 · GHSA-qxr8-q827-836c (glob) + GHSA-g3hv-75wg-m249 · GHSA-c859-jr93-m5j4 (minimatch), 모두 moderate -
+  # @sentry/nextjs > @sentry/bundler-plugins > glob 13 > minimatch 10 경유. 패치가 glob 14 · minimatch 11 메이저에만 있어 이 경로만 올린다.
+  # sentry 는 `glob(patterns, { absolute, nodir })` 만 호출해 14 의 API 변경에 닿지 않는다(notiiv-monorepo-web 과 같은 처리).
+  # **sentry 가 glob 14 로 올리면 두 줄을 지운다.**
+  '@sentry/bundler-plugins>glob': '^14.0.6'
+  'minimatch@11': '^11.0.10'

@@ -94,20 +94,19 @@ describe("proxy", () => {
 	});
 
 	describe("2027 정적 사이트", () => {
-		it.each([
-			"/",
-			"/technology.html",
-			"/news-202609-green.html",
-		])("%s 는 그대로 통과시키고 정적 화면용 CSP 를 건다", (pathname) => {
-			const res = proxy(makeRequest(pathname)) as unknown as { headers: Headers };
-			expect(mockRedirect).not.toHaveBeenCalled();
-			// nonce 용 요청헤더 없이 통과
-			expect(mockNext).toHaveBeenCalledWith(undefined);
-			const csp = res.headers.get("Content-Security-Policy") ?? "";
-			expect(csp).toContain("script-src 'self' 'unsafe-inline'");
-			expect(csp).toContain("connect-src 'self' https://server.bigtablet.com");
-			expect(csp).not.toContain("nonce-");
-		});
+		it.each(["/", "/technology.html", "/news-202609-green.html"])(
+			"%s 는 그대로 통과시키고 정적 화면용 CSP 를 건다",
+			(pathname) => {
+				const res = proxy(makeRequest(pathname)) as unknown as { headers: Headers };
+				expect(mockRedirect).not.toHaveBeenCalled();
+				// nonce 용 요청헤더 없이 통과
+				expect(mockNext).toHaveBeenCalledWith(undefined);
+				const csp = res.headers.get("Content-Security-Policy") ?? "";
+				expect(csp).toContain("script-src 'self' 'unsafe-inline'");
+				expect(csp).toContain("connect-src 'self' https://server.bigtablet.com");
+				expect(csp).not.toContain("nonce-");
+			},
+		);
 
 		it.each([
 			["/about", "/about.html"],

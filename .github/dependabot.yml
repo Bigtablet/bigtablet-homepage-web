@@ -7,7 +7,7 @@ updates:
       day: monday
       time: "09:00"
       timezone: "Asia/Seoul"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0 # 2026-12-07 당분간 이 레포를 쓰지 않아 버전 업데이트를 멈춘다. 다시 쓸 때 5 로 되돌린다
     target-branch: develop
     labels:
       - dependencies
@@ -27,6 +27,7 @@ updates:
         update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
+    open-pull-requests-limit: 0 # 2026-12-07 당분간 버전 업데이트를 멈춘다
     directory: "/"
     schedule:
       interval: weekly
